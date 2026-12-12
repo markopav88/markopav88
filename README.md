@@ -1,6 +1,6 @@
 Building AIU Compilers @ IBM | CS @ Marist '26 Alum
 
-projects/fun...
+fun personal projects...
 
 - full-stack compiler in **C++17** targeting **6502 machine code**
   - includes: lexer, parser, AST generation, semantic analysis, and object code emission with ast & ir optimization
